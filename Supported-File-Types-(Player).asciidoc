@@ -1,0 +1,15 @@
+
+## Supported File Types (Player)
+
+The following is an exhaustive list of file types supported by PMan's Player interface.
+
+- .webm media files (video and audio)
+- .ogg media files (video and audio)
+- .mp4 video files
+- .mp3 audio files
+- .wav audio files
+- .flac audio files
+- .xspf playlist files
+- .m3u playlist files
+- .pls playlist files
+- .flv media files

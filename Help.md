@@ -4,7 +4,7 @@
 ### Common Questions
 - <a href="#filetypes-player">What file types can PMan's Player open?</a>
 - [What are PMan's hotkeys?](./hotkeys)
-- [Can I customize PMan's hotkeys?](#customize-hotkeys)
+- <a href="#customize-hotkeys">Can I customize PMan's hotkeys?</a>
 - .. other questions
 
 ----
